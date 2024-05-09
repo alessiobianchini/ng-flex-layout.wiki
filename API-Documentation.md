@@ -7,7 +7,7 @@ There are two (2) programmatic features, however, that are published for program
 Injectable service used to subscribe to MediaQuery activation changes. You can access
 its observable through the `media$` property
 ```typescript
-import {MediaObserver} from '@angular/flex-layout';
+import {MediaObserver} from 'ng-flex-layout';
 constructor(public mediaObserver: MediaObserver) { 
   mediaObserver.asObservable().subscribe(...);
 }
@@ -16,7 +16,7 @@ constructor(public mediaObserver: MediaObserver) {
 * **[BREAKPOINT](https://github.com/alessiobianchini/ng-flex-layout/wiki/BreakPoints)**:  
 Injection token used to override or extend the default breakpoints with custom MediaQuery breakpoints.
 ```typescript
-import {BREAKPOINT} from '@angular/flex-layout';
+import {BREAKPOINT} from 'ng-flex-layout';
 providers: [{provide: BREAKPOINT, useValue: MY_CUSTOM_BREAKPOINTS, multi: true}]
 ```
 

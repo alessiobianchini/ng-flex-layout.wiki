@@ -10,7 +10,7 @@ Traditionally developers customize Angular Layout with either:
 * Build-time [Custom Directives](https://github.com/alessiobianchini/ng-flex-layout/wiki/Breakpoints#custom-breakpoints-and-directives)
 * Run-time configuration overrides (eg [Startup Configuration](https://github.com/alessiobianchini/ng-flex-layout/blob/master/docs/documentation/Configuration.md) )
 ```ts
-import {FlexLayoutModule} from '@angular/flex-layout';
+import {FlexLayoutModule} from 'ng-flex-layout';
 
 FlexLayoutModule.withConfig({
     addFlexToParent       : true,
@@ -81,7 +81,7 @@ import {
   StyleBuilder,
   StyleDefinition,
   FlexAlignStyleBuilder,
-} from '@angular/flex-layout';
+} from 'ng-flex-layout';
 
 @Injectable()
 export class CustomAlignStyleBuilder extends StyleBuilder {

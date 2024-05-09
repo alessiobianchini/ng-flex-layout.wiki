@@ -2,7 +2,7 @@
 
 ```typescript
 import {InjectionToken, NgModule} from '@angular/core';
-import {BREAKPOINTS, DEFAULT_BREAKPOINTS, FlexLayoutModule} from '@angular/flex-layout';
+import {BREAKPOINTS, DEFAULT_BREAKPOINTS, FlexLayoutModule} from 'ng-flex-layout';
 
 export const BreakPointsProvider = { 
   provide: BREAKPOINTS,
@@ -29,7 +29,7 @@ This is an example to add mediaQueries that activate when printing:
 ##### `custom-breakpoints.ts`
 
 ```typescript
-import {BREAKPOINT} from '@angular/flex-layout';
+import {BREAKPOINT} from 'ng-flex-layout';
 
 const PRINT_BREAKPOINTS = [{
   alias: 'xs.print',
@@ -50,7 +50,7 @@ export const CustomBreakPointsProvider = {
 
 ```typescript
 import {CommonModule, NgModule} from '@angular/core';
-import {FlexLayoutModule} from '@angular/flex-layout';
+import {FlexLayoutModule} from 'ng-flex-layout';
 import {CustomBreakPointsProvider} from './custom-breakpoints.ts';
 
 @NgModule({
@@ -83,7 +83,7 @@ To disable the default breakpoints, you simply provide the option in your module
 
 ```typescript
 import {NgModule} from '@angular/core';
-import {FlexLayoutModule} from '@angular/flex-layout';
+import {FlexLayoutModule} from 'ng-flex-layout';
 
 @NgModule({
 	imports: [
@@ -105,7 +105,7 @@ in your module definition as follows:
 
 ```typescript
 import {NgModule} from '@angular/core';
-import {FlexLayoutModule} from '@angular/flex-layout';
+import {FlexLayoutModule} from 'ng-flex-layout';
 
 @NgModule({
   imports: [
@@ -149,7 +149,7 @@ To enable these custom, **responsive selectors**, developers must **extend** the
 
 ```typescript
 import {Directive} from '@angular/core';
-import {ShowHideDirective} from '@angular/flex-layout';
+import {ShowHideDirective} from 'ng-flex-layout';
 
 const selector = `[fxHide.xs.print]`;
 const inputs = ['fxHide.xs.print'];
