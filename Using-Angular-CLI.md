@@ -71,5 +71,5 @@ System.config({
 
 Developers are encouraged to review the live demos and source for the Flex-Layout Demos:
 
-* [Live Demos](https://ng-flex-layout.azurewebsites.net.com/)
+* [Live Demos](https://ng-flex-layout.azurewebsites.net/)
 * [Demo Source Code](https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/apps/demo-app/)

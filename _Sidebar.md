@@ -12,7 +12,7 @@
   * [Style Builders](https://github.com/alessiobianchini/ng-flex-layout/wiki/Style-Builders)
   * [Performance Considerations](https://github.com/alessiobianchini/ng-flex-layout/wiki/Performance-Considerations)
 * Demos 
-  * [Live Online](https://ng-flex-layout.azurewebsites.net.com/)
+  * [Live Online](https://ng-flex-layout.azurewebsites.net/)
   * [Source Code](https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/apps/demo-app/src/app/app.module.ts#L28)
 
 * StackBlitz Templates
