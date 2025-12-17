@@ -11,21 +11,22 @@ currently active.
 
 ### API Summary
 
-The injectable **MediaObserver** service has two (2) APIs:
+The injectable **MediaObserver** service exposes these APIs:
 
-- `asObservable(): Observable<MediaChange>`
-- `isActive(query: string): boolean`
+- `asObservable(): Observable<MediaChange[]>`
+- `asSignal(options?): Signal<MediaChange[]>`
+- `isActive(query: string | string[]): boolean`
 
 ---
 
-#### 1. **`MediaObserver::asObservable`**
+#### 1. **`MediaObserver::asObservable()`**
 
 Developers use Angular DI to inject a reference to the **MediaObserver** service as a **constructor** parameter.
 
 The **MediaObserver** is not an actual **Observable**. It is a wrapper of an Observable used to publish additional methods like `isActive(<alias>).
 
 ```typescript
-asObservable(): Observable<MediaChange>
+asObservable(): Observable<MediaChange[]>
 ```
 
 Use the `.asObservable()` accessor method to access the **Observable** and use **RxJS** operators; such as `media.asObservable().filter(....)`.
@@ -81,38 +82,41 @@ those fields will be an empty string [''].
 
 > This method is useful when the developer is not interested in using RxJS operators (eg `.map()`, `.filter()`).
 
-#### 2. **`MediaObserver::asObservable()`**
+#### 2. **`MediaObserver::asSignal()`**
 
 ```typescript
-import { Component } from '@angular/core';
-import { Subscription } from 'rxjs/Subscription';
-import { filter } from 'rxjs/operators/filter';
+asSignal(options?): Signal<MediaChange[]>
+```
 
-import { MediaChange, MediaObserver } from 'ng-flex-layout';
+`asSignal()` is a convenience wrapper around `toSignal(mediaObserver.asObservable())` and is useful when your component state is managed with Angular Signals (Angular 16+).
 
-@Component({
-  selector: 'responsive-component',
-})
+Typical usage inside an injection context:
+
+```typescript
+import { Component, computed } from '@angular/core';
+import { MediaObserver } from 'ng-flex-layout';
+
+@Component({ selector: 'responsive-component' })
 export class MyDemo {
-  constructor(media: MediaObserver) {
-    media
-      .asObservable()
-      .pipe(filter((change: MediaChange[]) => change[0].mqAlias == 'xs'))
-      .subscribe(() => {
-        this.loadMobileContent();
-      });
+  private readonly changes = this.media.asSignal();
+
+  readonly isXs = computed(() => this.changes().some(c => c.mqAlias === 'xs'));
+
+  constructor(private media: MediaObserver) {}
 
   loadMobileContent() {}
 }
 ```
 
+If you need to create the signal outside an injection context, pass an `Injector` via options.
+
 #### 3. **`MediaObserver::isActive()`**
 
 ```typescript
-isActive(query: string): boolean
+isActive(query: string | string[]): boolean
 ```
 
-This method is useful both for expressions in component templates and in component imperative logic. The query can be an alias or a mediaQuery.
+This method is useful both for expressions in component templates and in component imperative logic. The query can be an alias or a mediaQuery (or a list of them).
 
 For example:
 

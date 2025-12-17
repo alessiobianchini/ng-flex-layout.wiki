@@ -10,6 +10,7 @@ its observable through the `media$` property
 import {MediaObserver} from 'ng-flex-layout';
 constructor(public mediaObserver: MediaObserver) { 
   mediaObserver.asObservable().subscribe(...);
+  // Angular Signals (optional): mediaObserver.asSignal().subscribe-like via `effect`/`computed`
 }
 ```
 
@@ -166,5 +167,4 @@ Enhances the **ngStyle** directive with style updates based on mediaQuery activa
 ```html
 <div [ngStyle.xs]="{'font-size.px': 10, color: 'blue'}"></div>
 ```
-
 
