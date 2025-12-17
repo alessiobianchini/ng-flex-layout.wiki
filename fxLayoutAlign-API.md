@@ -39,4 +39,4 @@ container
 |  `baseline`      | `align-items: baseline; align-content: stretch`                    |
 
 
-[Layout]: https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/lib/flex/layout-align/layout-align.ts#L47
+[Layout]: https://github.com/alessiobianchini/ng-flex-layout/blob/master/projects/libs/flex-layout/flex/layout-align/layout-align.ts

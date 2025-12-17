@@ -7,6 +7,10 @@ npm install --save ng-flex-layout
 ```bash
 yarn add ng-flex-layout
 ```
+or:
+```bash
+pnpm add ng-flex-layout
+```
 
 ### Import the Angular Flex-Layout Module
 

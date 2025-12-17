@@ -28,4 +28,4 @@ container
 supported by this directive
 
 
-[Align]: https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/lib/flex/flex-align/flex-align.ts#L38
+[Align]: https://github.com/alessiobianchini/ng-flex-layout/blob/master/projects/libs/flex-layout/flex/flex-align/flex-align.ts

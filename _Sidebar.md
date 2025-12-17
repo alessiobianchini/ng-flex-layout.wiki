@@ -1,19 +1,17 @@
 * [Home](https://github.com/alessiobianchini/ng-flex-layout/wiki)
 
 * Quick Links
-  * [Gitter Chat](https://gitter.im/angular/flex-layout)
-  * [Discussion Forum](https://groups.google.com/g/ng-flex-layout)
+  * [Discussions](https://github.com/alessiobianchini/ng-flex-layout/discussions)
 
 * Documentation 
   * [Static API](https://github.com/alessiobianchini/ng-flex-layout/wiki/Declarative-API-Overview)
   * [Responsive API](https://github.com/alessiobianchini/ng-flex-layout/wiki/Responsive-API)
   * [API Documentation](https://github.com/alessiobianchini/ng-flex-layout/wiki/API-Documentation)
-  * [Custom Breakpoints](https://github.com/alessiobianchini/ng-flex-layout/wiki/Breakpoints)
-  * [Style Builders](https://github.com/alessiobianchini/ng-flex-layout/wiki/Style-Builders)
+  * [Custom Breakpoints](https://github.com/alessiobianchini/ng-flex-layout/wiki/BreakPoints)
   * [Performance Considerations](https://github.com/alessiobianchini/ng-flex-layout/wiki/Performance-Considerations)
 * Demos 
   * [Live Online](https://ng-flex-layout.azurewebsites.net/)
-  * [Source Code](https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/apps/demo-app/src/app/app.module.ts#L28)
+  * [Source Code](https://github.com/alessiobianchini/ng-flex-layout/tree/master/projects/apps/demo-app)
 
 * StackBlitz Templates
   * [Flex-Layout Template](https://stackblitz.com/edit/ng-flex-layout-seed)
@@ -24,7 +22,7 @@
   * [Complete Guide to FlexBox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
   
 * History
-  * [Why use Angular Layout](https://github.com/alessiobianchini/ng-flex-layout/wiki/Why-use-Angular-Layout)
+  * [Why use Flex-Layout](https://github.com/alessiobianchini/ng-flex-layout/wiki/Why-use-Flex-Layout)
   * [Browser Support](https://github.com/alessiobianchini/ng-flex-layout/wiki/Browser-Support)
   * [Background](https://github.com/alessiobianchini/ng-flex-layout/wiki/Background)
   * [Adaptive Layouts](https://github.com/alessiobianchini/ng-flex-layout/wiki/Adaptive-Layouts)
@@ -40,4 +38,3 @@
   * [Contributing](https://github.com/alessiobianchini/ng-flex-layout/blob/master/CONTRIBUTING.md)
   * [Coding Standards](https://github.com/alessiobianchini/ng-flex-layout/blob/master/CODING_STANDARDS.md)
   * [Code Review](https://github.com/alessiobianchini/ng-flex-layout/blob/master/CODE_REVIEWS.md)
-

@@ -1,4 +1,4 @@
-The [**fxLayoutGap** directive](https://github.com/alessiobianchini/ng-flex-layout/blob/master/src/lib/flex/layout-gap/layout-gap.ts#L38) 
+The [**fxLayoutGap** directive](https://github.com/alessiobianchini/ng-flex-layout/blob/master/projects/libs/flex-layout/flex/layout-gap/layout-gap.ts) 
 should be used on to specify margin gaps on children within a flexbox container (e.g. nested within a fxLayout container). There is a secondary mode to enable a gutter system with a margin applied on the host element.
 
 ## Default Mode
