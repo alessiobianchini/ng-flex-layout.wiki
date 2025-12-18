@@ -10,9 +10,14 @@ its observable through the `media$` property
 import {MediaObserver} from 'ng-flex-layout';
 constructor(public mediaObserver: MediaObserver) { 
   mediaObserver.asObservable().subscribe(...);
-  // Angular Signals (optional): mediaObserver.asSignal().subscribe-like via `effect`/`computed`
+  // Angular Signals (optional): mediaObserver.asSignal() (+ wrappers on MatchMedia/MediaMarshaller)
 }
 ```
+
+For advanced/custom integrations (library internals), see also:
+
+* **[MatchMedia](https://github.com/alessiobianchini/ng-flex-layout/wiki/MatchMedia)** (low-level observable of `MediaChange` events)
+* **[MediaMarshaller](https://github.com/alessiobianchini/ng-flex-layout/wiki/MediaMarshaller)** (directive registry + style update triggers)
 
 * **[BREAKPOINT](https://github.com/alessiobianchini/ng-flex-layout/wiki/BreakPoints)**:  
 Injection token used to override or extend the default breakpoints with custom MediaQuery breakpoints.
@@ -167,4 +172,3 @@ Enhances the **ngStyle** directive with style updates based on mediaQuery activa
 ```html
 <div [ngStyle.xs]="{'font-size.px': 10, color: 'blue'}"></div>
 ```
-
