@@ -60,6 +60,28 @@ import {DemoAppComponent} from './demo-app/demo-app';
 export class DemoAppModule {}
 ```
 
+### 2) Angular Standalone Components (Modern Approach)
+
+With Angular 22+, you can import the directives or the module directly into your Standalone Components without needing an `NgModule`:
+
+```typescript
+import { Component } from '@angular/core';
+import { FlexLayoutModule } from 'ng-flex-layout';
+// Or import individually: import { DefaultLayoutDirective, DefaultFlexDirective } from 'ng-flex-layout/flex';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [FlexLayoutModule],
+  template: `
+    <div fxLayout="row" fxLayoutAlign="center center">
+      <div fxFlex="50%">I am centered!</div>
+    </div>
+  `
+})
+export class AppComponent {}
+```
+
 ### Local Builds
 
 Developers can, however, easily install this `ng-flex-layout` library using a **local repository build** 

@@ -32,16 +32,39 @@ npm install ng-flex-layout @angular/cdk --save
 
 >  This installs the most recent npm release of Flex-Layout.
 
-## Import the Angular Flex-Layout NgModule
+## Usage with Angular Standalone Components (Modern Approach)
+
+With Angular 19+ and Standalone Components, you can import `FlexLayoutModule` directly into your components:
+
+**src/app/app.component.ts**
+```typescript
+import { Component } from '@angular/core';
+import { FlexLayoutModule } from 'ng-flex-layout';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [FlexLayoutModule],
+  template: `
+    <div fxLayout="row" fxLayoutAlign="center center">
+      <div fxFlex="50%">I am centered!</div>
+    </div>
+  `
+})
+export class AppComponent {}
+```
+
+## Import the Angular Flex-Layout NgModule (Legacy Approach)
   
 **src/app/app.module.ts**
 ```typescript
 import {NgModule} from '@angular/core';
 import {FlexLayoutModule} from 'ng-flex-layout';
 // other imports 
+
 @NgModule({
   imports: [FlexLayoutModule],
-  ...
+  // ...
 })
 export class PizzaPartyAppModule {}
 ```

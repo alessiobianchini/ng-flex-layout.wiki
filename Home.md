@@ -14,7 +14,7 @@ Angular Layout is a pure-Typescript Layout engine; unlike the pure CSS implement
 Flexbox libraries and the JS+CSS implementation of AngularJS Material Layouts.
 
 * This implementation of Angular Layout is independent of Angular Material (v1 or v2)
-* This implementation is currently only available for Angular (v4.1 and higher) applications
+* This implementation is currently only available for Angular (v22.0.0 and higher) applications
 
 ### Featured Demo
 
