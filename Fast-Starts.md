@@ -1,16 +1,17 @@
 ### Install from npm
 
-The 22.x release requires Angular and Angular CDK 22 or later. Choose the CDK
-version matching your application's Angular version. For Angular 22:
+The 22.x package built from the current source requires Angular and Angular CDK
+22.3 or later. Choose the CDK version matching your application's Angular
+version. For Angular 22:
 
 ```terminal
-npm install --save ng-flex-layout @angular/cdk@^22
+npm install --save ng-flex-layout @angular/cdk@^22.3
 ```
 
 or with pnpm:
 
 ```terminal
-pnpm add ng-flex-layout @angular/cdk@^22
+pnpm add ng-flex-layout @angular/cdk@^22.3
 ```
 
 Next, modify your `app.module.ts` to use the `FlexLayoutModule`:
@@ -40,7 +41,7 @@ export class DemoAppModule {}
 If you are using the Angular CLI to bundle and serve your application (using `ng serve`), run the following command:
 
 ```terminal
-npm install --save ng-flex-layout @angular/cdk@^22
+npm install --save ng-flex-layout @angular/cdk@^22.3
 ```
 
 Next, modify your `app.module.ts` to use the `FlexLayoutModule`:
@@ -65,7 +66,7 @@ export class DemoAppModule {}
 
 ### 2) Angular Standalone Components (Modern Approach)
 
-With Angular 22+, you can import the directives or the module directly into your Standalone Components without needing an `NgModule`:
+With Angular 22.3+, you can import the directives or the module directly into your Standalone Components without needing an `NgModule`:
 
 ```typescript
 import { Component } from '@angular/core';
