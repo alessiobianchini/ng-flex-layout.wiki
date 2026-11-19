@@ -1,13 +1,16 @@
 ## Install Latest NPM Release
 
+The 22.x release requires Angular and Angular CDK 22 or later. Install a CDK
+version matching your application's Angular version. For Angular 22:
+
 ```bash
-npm install --save ng-flex-layout@latest
+npm install --save ng-flex-layout@latest @angular/cdk@^22
 ```
 
 or:
 
 ```bash
-pnpm add ng-flex-layout@latest
+pnpm add ng-flex-layout@latest @angular/cdk@^22
 ```
 
 > For recent fixes and code merges that have **not yet been released to npm**, prefer installing from a local build.

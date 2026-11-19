@@ -1,13 +1,16 @@
 ### Install from npm
 
+The 22.x release requires Angular and Angular CDK 22 or later. Choose the CDK
+version matching your application's Angular version. For Angular 22:
+
 ```terminal
-npm install --save ng-flex-layout
+npm install --save ng-flex-layout @angular/cdk@^22
 ```
 
 or with pnpm:
 
 ```terminal
-pnpm add ng-flex-layout
+pnpm add ng-flex-layout @angular/cdk@^22
 ```
 
 Next, modify your `app.module.ts` to use the `FlexLayoutModule`:
@@ -37,7 +40,7 @@ export class DemoAppModule {}
 If you are using the Angular CLI to bundle and serve your application (using `ng serve`), run the following command:
 
 ```terminal
-npm install --save ng-flex-layout
+npm install --save ng-flex-layout @angular/cdk@^22
 ```
 
 Next, modify your `app.module.ts` to use the `FlexLayoutModule`:
